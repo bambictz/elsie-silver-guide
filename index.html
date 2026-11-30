@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Elsie Silver Reader's Guide</title>
+<link rel="artifact-thumbnail" href="og-image.png">
+<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="A spoiler-safe fan companion to Elsie Silver's connected small-town romance universe: Gold Rush Ranch, Chestnut Springs, Rose Hill and Emerald Lake. Books, characters, towns, timeline, recaps, family trees and connections.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,6 +138,81 @@ a.lnk,button.lnk{color:var(--accent);background:none;border:0;padding:0;font:inh
 .order li.soon .ti,.order li.opt .ti{font-style:italic;color:var(--muted)}
 .order button.lnk{text-decoration:none;color:var(--fg);text-align:left}
 .order button.lnk:hover{color:var(--accent);text-decoration:underline}
+/* welcome banner: prairie dusk */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:center;margin:0 0 26px;padding:28px 28px 46px;border-radius:18px;overflow:hidden;color:#fff;isolation:isolate;
+ background:radial-gradient(1.5px 1.5px at 8% 18%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 30% 9%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 52% 22%,#ffe7c4 50%,transparent 51%),radial-gradient(1px 1px at 66% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 88% 26%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 18% 40%,#fff 50%,transparent 51%),
+  radial-gradient(ellipse 60% 40% at 75% 100%,#f3b48c99,transparent 70%),linear-gradient(175deg,#22374f 0%,#3f5876 38%,#8c7894 68%,#d9998f 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath fill='%23182434' fill-opacity='.55' d='M0 70 L120 40 L210 62 L330 22 L430 58 L520 34 L640 66 L760 30 L860 56 L980 26 L1080 52 L1200 38 V120 H0Z'/%3E%3Cpath fill='%2311192a' d='M0 96 C150 80 300 92 450 86 S760 74 900 88 S1100 96 1200 84 V120 H0Z'/%3E%3Cg fill='%2311192a'%3E%3Crect x='70' y='78' width='4' height='22'/%3E%3Crect x='150' y='76' width='4' height='24'/%3E%3Crect x='230' y='78' width='4' height='22'/%3E%3Crect x='310' y='80' width='4' height='20'/%3E%3C/g%3E%3Cpath stroke='%2311192a' stroke-width='2' fill='none' d='M70 84 L314 86 M70 92 L314 93'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+.hero .eyebrow{color:#f6d6c8}
+.hero-h{font-size:clamp(1.7rem,4vw,2.4rem);color:#fff;margin:4px 0 8px;line-height:1.05}
+.hero-h span{font-style:italic;color:#ffd9a8;display:inline-block}
+.hero p{margin:0 0 14px;color:#eef0f6;max-width:52ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.stats span{background:#ffffff1f;border:1px solid #ffffff38;border-radius:999px;padding:4px 12px;font-size:.86rem;white-space:nowrap}
+.stats b{font-family:var(--display);font-weight:400;font-size:1.15rem;margin-right:4px}
+.hero-act{display:flex;flex-wrap:wrap;gap:8px}
+.hero .buybtn{background:#fff;color:#22374f;border-color:#fff}
+.hero .buybtn.ghost{background:#ffffff14;color:#fff;border-color:#ffffff70}
+.hero .buybtn:focus-visible{outline:2px solid #ffd9a8;outline-offset:2px}
+.hero-covers{position:relative;height:240px}
+.hero-cv{position:absolute;top:14px;width:118px;padding:0;border:0;background:none;cursor:pointer;border-radius:6px;box-shadow:0 16px 30px rgba(8,14,30,.5);transition:transform .25s}
+.hero-cv .cover{border-radius:6px}
+.hc0{left:calc(50% - 222px);transform:rotate(-13deg) translateY(24px)}
+.hc1{left:calc(50% - 118px);z-index:2;transform:rotate(-4deg) translateY(2px)}
+.hc2{left:calc(50% - 4px);z-index:1;transform:rotate(5deg) translateY(4px)}
+.hc3{left:calc(50% + 100px);transform:rotate(13deg) translateY(26px)}
+.hero-cv:hover,.hero-cv:focus-visible{transform:translateY(-12px) rotate(0);z-index:3;outline:none}
+.hero-cv:focus-visible{box-shadow:0 0 0 3px #ffd9a8,0 16px 30px rgba(8,14,30,.5)}
+.hero-cv .tag{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);white-space:nowrap;font-size:.72rem;color:#fff;opacity:.85}
+@media (prefers-reduced-motion:reduce){.hero-cv{transition:none}}
+@media (max-width:700px){.hero{grid-template-columns:1fr;padding:18px 16px 40px}.hero-covers{height:180px;order:-1}.hero-cv{width:84px;top:8px}.hero-cv .tag{display:none}
+ .hc0{left:calc(50% - 150px)}.hc1{left:calc(50% - 84px)}.hc2{left:calc(50% - 6px)}.hc3{left:calc(50% + 62px)}}
+/* cover shelf */
+.shelf-wrap{margin:0 0 18px}
+.shelf-head{display:flex;align-items:center;gap:10px;margin:0 0 6px}
+.shelf-head h3{font-size:1.15rem}
+.shelf-head span{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.shelf-nav{margin-left:auto;display:flex;gap:6px}
+.shelf-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;display:grid;place-items:center}
+.shelf-nav button:disabled{opacity:.35;cursor:default}
+.shelf-nav svg{width:18px;height:18px}
+.shelf{list-style:none;margin:0;padding:12px 10px 14px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:10px;scrollbar-width:thin;
+  background:linear-gradient(to bottom,transparent calc(100% - 22px),var(--sunk) calc(100% - 22px));border-radius:0 0 var(--r) var(--r)}
+.shelf li{flex:none;width:122px;scroll-snap-align:start}
+.sh{display:block;width:100%;padding:0;border:0;background:none;color:var(--fg);font:inherit;text-align:left;cursor:pointer;position:relative}
+.sh .cover{box-shadow:0 8px 16px rgba(0,0,0,.22),inset 0 0 0 1px rgba(0,0,0,.06);transition:transform .2s}
+.sh:hover .cover,.sh:focus-visible .cover{transform:translateY(-4px)}
+.sh .num{position:absolute;top:-8px;left:-6px;z-index:2;min-width:28px;height:28px;padding:0 6px;border-radius:14px;display:grid;place-items:center;font-family:var(--mono);font-size:.78rem;font-weight:500;color:#fff;box-shadow:0 0 0 3px var(--bg)}
+.sh .tt{display:block;margin-top:8px;font-size:.88rem;line-height:1.25;font-weight:700}
+.sh .yy{display:block;font-size:.76rem;color:var(--muted);white-space:nowrap}
+.sh.soon .cover{background:none;border:2px dashed var(--line);box-shadow:none;display:grid;place-items:center;text-align:center;font-family:var(--display);font-size:1rem;color:var(--muted);padding:8px}
+@media (prefers-reduced-motion:reduce){.sh .cover{transition:none}}
+@media (max-width:600px){.shelf li{width:104px}.shelf{gap:12px}.shelf-nav{display:none}}
+/* couples gallery */
+.couples{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.cp{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:180px}
+.cp.flash{box-shadow:0 0 0 3px var(--accent)}
+.cp .stage-c{display:block;padding:16px 22px 0;border:0;cursor:pointer;font:inherit;width:100%}
+.cp .stage-c .cover{box-shadow:0 10px 18px rgba(0,0,0,.25);border-radius:4px 4px 0 0}
+.cp .body{padding:12px 14px 14px;display:grid;gap:6px;border-top:1px solid var(--line)}
+.cp .names{font-family:var(--display);font-size:1.3rem;line-height:1.1;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
+.cp .names button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.cp .names button:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px}
+.cp .names svg{width:15px;height:15px;flex:none}
+.cp .meta{font-size:.84rem;color:var(--muted)}
+.cp .tropes{display:flex;flex-wrap:wrap;gap:4px}
+.cp .tropes span{font-size:.74rem;line-height:1.3;padding:3px 8px;border-radius:999px;background:var(--sunk);color:var(--fg)}
+.cp .cp-links{font-size:.86rem;margin-top:2px}
+@media (max-width:600px){.couples{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cp .stage-c{padding:12px 14px 0}.cp .names{font-size:1.05rem}.cp .body{padding:10px}.cp .tropes span{font-size:.7rem}}
+.extras{list-style:none;margin:0;padding:0 14px 6px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 24px}
+.extras li{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.extras li .d{flex:none;width:9px;height:9px;border-radius:50%;align-self:center}
+.extras li .ti{flex:1;min-width:0}
+.extras li .k{display:block;font-size:.82rem;color:var(--muted)}
+.extras a{color:var(--fg);text-decoration:none}
+.extras a:hover{color:var(--accent);text-decoration:underline}
+.extras-h{margin:10px 14px 2px;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.extras-foot{margin:8px 14px 14px;font-size:.86rem;color:var(--muted)}
 .poster{margin:6px 14px 14px;display:grid;gap:6px}
 .poster a{display:block;width:100%;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#172636}
 .poster canvas{display:block;width:100%;height:auto}
@@ -185,6 +262,23 @@ ol.tl b{display:block;font-weight:700}
 ol.tl p{margin:2px 0 0;color:var(--muted);font-size:.93rem;max-width:72ch}
 .mapwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:start}
 @media (max-width:860px){.mapwrap{grid-template-columns:1fr}}
+.mapsvg.imap{background:#a8c9d9;border-color:var(--line)}
+.imap text{font-family:var(--display);fill:#2b2a26;pointer-events:none}
+.imap .lab{paint-order:stroke;stroke:#f3ecd6;stroke-width:4px;stroke-linejoin:round}
+.imap .reg-t{font-style:italic;letter-spacing:.18em;fill:#6b6450;font-size:15px}
+.imap .sea-t{font-style:italic;letter-spacing:.2em;fill:#3f6a82;font-size:13px}
+.imap .note-t{font-family:var(--body);font-style:italic;font-size:11px;fill:#4a4a42}
+.imap svg>:not(.pin){pointer-events:none}
+.imap .pin{cursor:pointer;outline:none}
+.imap .pin .hit,.imap .pin.on .hit{fill:transparent;stroke:none;r:22px}
+.imap .pin .drop{stroke:#fff;stroke-width:2;transition:transform .2s;transform-box:fill-box;transform-origin:50% 100%}
+.imap .pin:hover .drop,.imap .pin:focus-visible .drop,.imap .pin.on .drop{transform:scale(1.18)}
+.imap .pin.on .drop{stroke:#22374f;stroke-width:2.5}
+.imap .pin:focus-visible .lab{stroke:#ffd9a8}
+.imap .pin .lab{font-size:13px;font-weight:400}
+.imap .pin .sub{font-family:var(--body);font-size:10px;fill:#5a5648}
+@media (prefers-reduced-motion:reduce){.imap .pin .drop{transition:none}}
+@media (max-width:600px){.mapsvg.imap{overflow-x:auto}.mapsvg.imap svg{min-width:600px}}
 .mapsvg{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .mapsvg svg{display:block;width:100%;height:auto}
 .mapsvg .land{fill:var(--sunk);stroke:var(--line);stroke-width:1.5}
@@ -204,6 +298,22 @@ ol.tl p{margin:2px 0 0;color:var(--muted);font-size:.93rem;max-width:72ch}
 .place .n{font-family:var(--mono);font-size:.68rem;color:var(--bronze);margin-right:6px}
 /* recaps */
 .recap{max-width:820px}
+.rc-head{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;padding:0 0 14px;margin-bottom:4px;border-bottom:3px solid var(--bc)}
+.rc-head .cover{box-shadow:0 8px 16px rgba(0,0,0,.22)}
+.rc-head h3{font-size:1.5rem}
+.rc-chip{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 4px}
+.rc-chip .mini{width:22px;flex:none;display:block}
+.rc-chip .mini .cover{border-radius:3px}
+.rc-chip .mini .spine span{display:none}
+.rc-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:820px;margin-top:14px}
+.rc-nav button{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;text-align:left;font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;cursor:pointer;min-height:44px}
+.rc-nav button.nx{grid-template-columns:1fr 44px;text-align:right}
+.rc-nav button:hover{border-color:var(--accent)}
+.rc-nav .mini .spine span{display:none}
+.rc-nav small{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rc-nav b{font-family:var(--display);font-weight:400;font-size:1.05rem}
+.rc-more{max-width:820px;font-size:.92rem;margin-top:12px}
+@media (max-width:600px){.rc-head{grid-template-columns:72px 1fr;gap:12px}.rc-head h3{font-size:1.25rem}.rc-nav{grid-template-columns:1fr}}
 .recap h3{font-size:1.35rem}
 .recap h4{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);margin:18px 0 6px;font-weight:500}
 .recap ul{margin:0;padding-left:20px;display:grid;gap:5px}
@@ -249,11 +359,21 @@ dialog.spd::backdrop{background:rgba(10,8,22,.65)}
 .spd .in{padding:22px 22px 18px}
 .spd h2{margin:6px 0 8px}
 .spd p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
-.spd .opts{display:grid;gap:7px}
-.spd .opts button{text-align:left;font:inherit;cursor:pointer;background:var(--bg);color:var(--fg);border:1.5px solid var(--line);border-radius:var(--r);padding:9px 14px}
-.spd .opts button:hover,.spd .opts button.cur{border-color:var(--accent)}
-.spd .opts b{display:block;font-weight:700}
-.spd .opts span{display:block;font-size:.84rem;color:var(--muted)}
+.spd .opts{display:grid;gap:12px}
+.sp-quick{display:flex;flex-wrap:wrap;gap:8px}
+.sp-ser{border:1px solid var(--line);border-radius:var(--r);margin:0;padding:6px 10px 8px;display:grid;gap:2px}
+.sp-ser legend{display:flex;align-items:center;gap:8px;padding:0 6px;font-family:var(--display);font-size:1.02rem}
+.sp-ser legend .lnk{font-family:var(--body);font-size:.82rem}
+.sp-bk{display:grid;grid-template-columns:22px 26px 1fr;gap:10px;align-items:center;padding:6px 4px;border-radius:6px;cursor:pointer;min-height:44px}
+.sp-bk:hover{background:var(--sunk)}
+.sp-bk input{width:20px;height:20px;margin:0;accent-color:var(--accent);cursor:pointer}
+.sp-bk .mini{display:block;width:26px}
+.sp-bk .mini .spine span{display:none}
+.sp-bk b{display:block;font-weight:700;font-size:.95rem;line-height:1.2}
+.sp-bk small{display:block;font-size:.8rem;color:var(--muted)}
+.sp-foot{position:sticky;bottom:-18px;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px -22px 0;padding:12px 22px;background:var(--surface);border-top:1px solid var(--line)}
+.sp-foot span{font-size:.86rem;color:var(--muted)}
+.spd .opts .chip{text-align:center}
 .spd .fine{margin:12px 0 0;font-size:.8rem}
 /* ---- The Reader's Atlas extras ---- */
 .atlas{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 11px;align-self:center}
@@ -264,6 +384,18 @@ dialog.spd::backdrop{background:rgba(10,8,22,.65)}
 footer.site{border-top:1px solid var(--line);background:var(--stars),var(--surface);margin-top:10px}
 footer.site .wrap{padding-block:26px 34px;display:grid;gap:14px}
 footer.site h2{font-size:1.3rem}
+.more-guides{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px}
+.mg-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.mg-top h2{font-size:1.15rem}
+.mg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.mg{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--fg);text-decoration:none;min-height:64px}
+.mg:hover{border-color:var(--accent)}
+.mg:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mg-bk{display:block;width:40px;aspect-ratio:2/3;border-radius:3px;overflow:hidden;background:var(--sc);box-shadow:0 3px 8px rgba(0,0,0,.2)}
+.mg-bk img{display:block;width:100%;height:100%;object-fit:cover}
+.mg b{display:block;font-weight:700;font-size:.92rem;line-height:1.25}
+.mg small{display:block;color:var(--muted);font-size:.8rem}
+@media (max-width:600px){.mg-grid{grid-template-columns:1fr 1fr}.mg{grid-template-columns:34px 1fr;gap:8px;padding:8px}.mg-bk{width:34px}.mg b{font-size:.84rem}}
 .buyrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .buy{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg);color:var(--fg);text-decoration:none;min-height:44px}
 .buy:hover{border-color:var(--accent)}
@@ -319,13 +451,12 @@ footer.site h2{font-size:1.3rem}
   footer.site .wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 }
 </style>
-
 <!-- Share preview (Facebook, Instagram DMs, iMessage, WhatsApp, X, Pinterest) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Reader's Atlas">
 <meta property="og:url" content="https://readersatlas.com/elsie-silver-guide/">
 <meta property="og:title" content="The Elsie Silver Reader&#x27;s Guide · Free &amp; spoiler-safe">
-<meta property="og:description" content="A spoiler-safe fan companion to Elsie Silver&#x27;s connected small-town romance universe: Gold Rush Ranch, Chestnut Springs, Rose Hill and Emerald Lake. Books, characters, towns, timeline, recaps, family trees and connections.">
+<meta property="og:description" content="A spoiler-safe fan companion to Elsie Silver&#x27;s connected small-town romance universe: Gold Rush Ranch, Chestnut Springs, Rose Hill and Emerald Lake. Reading order, couples, recaps, an illustrated map, family trees and connections.">
 <meta property="og:image" content="https://readersatlas.com/elsie-silver-guide/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -363,8 +494,9 @@ footer.site h2{font-size:1.3rem}
       <a class="kofi" href="https://ko-fi.com/readersatlas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 4v1.5M11.5 3v2.5"/></svg>Buy me a coffee</a>
       <div class="socials"><a class="social" href="https://www.instagram.com/readers.atlas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@readers.atlas</a>
       <a class="social" href="https://www.tiktok.com/@readers.atlas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.3 4.6 5 5"/></svg>TikTok</a></div>
-      <a class="home" href="https://readersatlas.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>More guides at The Reader's Atlas</a>
     </div>
+    <section class="more-guides" aria-labelledby="mg-h"><div class="mg-top"><h2 id="mg-h">More guides from The Reader's Atlas</h2><a class="lnk" href="https://readersatlas.com">See all guides</a></div><div class="mg-grid"><a class="mg" href="https://readersatlas.com/maple-hills/" style="--sc:#5a5fc4"><span class="mg-bk"><img src="https://readersatlas.com/covers/maple-wf.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Maple Hills Reader&#x27;s Guide</b><small>Hannah Grace</small></span></a><a class="mg" href="https://readersatlas.com/The-boys-of-tommen/" style="--sc:#13233a"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9781728299976-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Boys of Tommen</b><small>Chloe Walsh</small></span></a><a class="mg" href="https://readersatlas.com/twilight/" style="--sc:#8e1b22"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9780316160193-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Twilight Reader&#x27;s Guide</b><small>Stephenie Meyer</small></span></a><a class="mg" href="https://readersatlas.com/Maasverse/" style="--sc:#4a3a98"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9781619634442-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Maasverse</b><small>Sarah J. Maas</small></span></a><a class="mg" href="https://readersatlas.com/Acotar-codex/" style="--sc:#4a2f7c"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9781619634466-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Prythian Codex</b><small>Sarah J. Maas</small></span></a><a class="mg" href="https://readersatlas.com/Empyrean_Codex/" style="--sc:#2c4a86"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9781649374172-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Empyrean Codex</b><small>Rebecca Yarros</small></span></a><a class="mg" href="https://readersatlas.com/briar-u/" style="--sc:#0e1b2c"><span class="mg-bk"><img src="https://covers.openlibrary.org/b/isbn/9781775293941-M.jpg?default=false" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span><b>The Briar U Universe</b><small>Elle Kennedy</small></span></a></div></section>
+    <p class="fine" id="gc-visits" hidden></p>
     <p class="fine">Fan-made guide, not affiliated with Elsie Silver or her publishers (Bloom Books, Piatkus or Atria Books). All characters and worlds belong to their creators.</p>
     <p class="fine">Some book links may be affiliate links, which means I may earn a small commission at no extra cost to you.</p>
     <p class="fine">Part of <a href="https://readersatlas.com">The Reader's Atlas</a> · <a href="https://www.instagram.com/readers.atlas" target="_blank" rel="noopener">@readers.atlas</a> on Instagram · <a href="https://www.tiktok.com/@readers.atlas" target="_blank" rel="noopener">@readers.atlas</a> on TikTok · <a href="https://ko-fi.com/readersatlas" target="_blank" rel="noopener">Ko-fi</a></p>
@@ -372,10 +504,11 @@ footer.site h2{font-size:1.3rem}
 <dialog class="spd" id="spd" aria-labelledby="spd-t">
   <div class="in">
     <p class="eyebrow">Spoiler warning</p>
-    <h2 id="spd-t">How far have you read?</h2>
-    <p>This codex covers all four series. Pick the book you're on in the recommended reading order and I'll blur anything from later books. Tap a blurred item to peek, or change this any time with the eye button at the top. Started with Chestnut Springs? Pick your place anyway; a few Gold Rush Ranch details will show.</p>
+    <h2 id="spd-t">Which books have you read?</h2>
+    <p>Tick every book you've finished, in any order. Anything from a book you haven't ticked stays blurred, and you can tap a blurred item to peek. Change this any time with the eye button at the top.</p>
     <div class="opts" id="spd-opts"></div>
-    <p class="fine">Your choice is remembered on this device.</p>
+    <div class="sp-foot"><span id="spd-count" role="status"></span><button type="button" class="buybtn" id="spd-save">Save</button></div>
+    <p class="fine">Your choices are remembered on this device.</p>
   </div>
 </dialog>
 </footer>
@@ -888,22 +1021,29 @@ const C=Object.fromEntries(CHARS.map(c=>[c.id,c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 /* ============ SPOILER SHIELD ============
-   Level L = reading book L in the recommended order (0 Off to the Races … 13 Fever Dream); 14 = show everything.
-   Premises and items from books you haven't started are blurred. Twists stay blurred until their book is finished.
-   Any detail that names a later book is held back until that book is finished. */
+   Readers tick the books they've read in the spoiler pop-up. Anything that comes from, or names, a book they
+   haven't ticked is blurred until they tap it. Saved on this device. */
 const MAXL=BOOKLIST.length;
 const BMENT=[[/Off to the Races/,0],[/A Photo Finish|Photo Finish/,1],[/The Front Runner|Front Runner/,2],[/A False Start|False Start/,3],[/Flawless/,4],[/Heartless/,5],[/Powerless/,6],[/Reckless/,7],[/Hopeless/,8],[/Wild Love/,9],[/Wild Eyes/,10],[/Wild Side/,11],[/Wild Card/,12],[/Fever Dream|Midnight Rush/,13]];
-let spLevel=store.get("silverSpoiler",null);
+const READS=new Set();
+let spSet=false;
+(()=>{const v=store.get("silverReadBooks",null);
+ if(Array.isArray(v)){v.forEach(c=>{if(BIDX[c]!==undefined)READS.add(BIDX[c])});spSet=true;return}
+ /* earlier visitors chose "reading book L": treat every book before it as read */
+ const L=store.get("silverSpoiler",null);if(typeof L==="number"){for(let i=0;i<Math.min(L,BOOKLIST.length);i++)READS.add(i);spSet=true;saveReads()}})();
+function saveReads(){store.set("silverReadBooks",[...READS].sort((a,b)=>a-b).map(i=>BOOKLIST[i].c))}
 const SPK=new Set();
-const PL=()=>spLevel===null?0:spLevel;
-const ALL=()=>PL()>=MAXL;
+const isRead=i=>READS.has(i);
+const ALL=()=>READS.size>=MAXL;
 const bi=b=>BIDX[b]??0;
 const firstBook=b=>{const xs=String(b||"OR").split(" ").map(x=>BIDX[x]).filter(x=>x!==undefined);return xs.length?Math.min(...xs):0};
-const mention=t=>{let m=-1;const s=String(t||"");BMENT.forEach(([re,i])=>{if(i>m&&re.test(s))m=i});return m};
-const later=t=>mention(String(t||"").replace(/Off to the Races/g,""));
-const hideItem=f=>!ALL()&&f>PL();
-const hideField=r=>!ALL()&&r>=0&&r>=PL();
-const risk=(text,base)=>Math.max(base??-1,later(text));
+/* books named in a piece of text; returns one that is unread if any, so the text stays blurred until all are read */
+const mentions=t=>{const s=String(t||""),xs=[];BMENT.forEach(([re,i])=>{if(re.test(s))xs.push(i)});return xs};
+const pickIdx=xs=>{xs=xs.filter(x=>x>=0);if(!xs.length)return -1;return xs.find(x=>!isRead(x))??Math.max(...xs)};
+const later=t=>pickIdx(mentions(String(t||"").replace(/Off to the Races/g,"")));
+const hideItem=f=>!ALL()&&!isRead(f);
+const hideField=r=>!ALL()&&r>=0&&!isRead(r);
+const risk=(text,base)=>pickIdx([base??-1,...mentions(String(text||"").replace(/Off to the Races/g,""))]);
 function sp(hide,key,html,tag){if(!hide||SPK.has(key))return html;tag=tag||"span";return `<${tag} class="sp-hidden" data-spk="${key}" title="Spoiler: tap to reveal">${html}</${tag}>`}
 
 /* names: a character can go by another name until their reveal */
@@ -919,25 +1059,31 @@ const statusPill=s=>s==="dead"?`<span class="pill p-dead">Deceased</span>`:"";
 const bookTag=b=>b.split(" ").map(x=>BOOKS[x]).join(" · ");
 function charLink(id){return C[id]?`<button class="lnk" data-go="char:${id}">${esc(nm(id))}</button>`:esc(nm(id))}
 
-/* spoiler dialog options, grouped by series */
-(function(){let h="",last="";
- BOOKLIST.forEach((b,i)=>{if(b.s!==last){h+=`<p class="opt-h">${esc(SERIES[b.s].name)}</p>`;last=b.s}
-  h+=`<button type="button" data-lv="${i}"><b>${i===0?"I'm new, or reading ":"Reading "}${esc(b.title)}</b><span>${i===0?"Hide everything after the first page":"Finished "+esc(BOOKLIST[i-1].title)}</span></button>`});
- h+=`<p class="opt-h">All caught up</p><button type="button" data-lv="${MAXL}"><b>I've finished Fever Dream, or don't mind spoilers</b><span>Show everything</span></button>`;
- $("#spd-opts").innerHTML=h})();
-const LVLAB=i=>i>=MAXL?"Showing everything":"Reading "+BOOKLIST[i].title;
-function spStrip(){$("#sp-strip").innerHTML=ALL()?`<span>Spoilers: <b>${LVLAB(MAXL)}</b></span><button class="lnk" data-open-sp>Change</button>`:`<span>Spoilers: <b>${esc(LVLAB(PL()))}</b>. Blurred items come from books you haven't finished. Tap one to peek.</span><button class="lnk" data-open-sp>Change</button>`;
- document.querySelectorAll("#spd-opts [data-lv]").forEach(b=>b.classList.toggle("cur",+b.dataset.lv===PL()))}
+/* spoiler pop-up: a checklist of every book, grouped by series */
+function renderSpOpts(){
+ const grp=Object.keys(SERIES).filter(k=>BOOKLIST.some(b=>b.s===k));
+ $("#spd-opts").innerHTML=`<div class="sp-quick"><button type="button" class="chip" data-sp-all>I've read them all</button><button type="button" class="chip" data-sp-none>Clear all</button></div>`+
+  grp.map(k=>`<fieldset class="sp-ser"><legend>${sw(k)}${esc(SERIES[k].name)}<button type="button" class="lnk" data-sp-ser="${k}">Tick series</button></legend>${BOOKLIST.map((b,i)=>[b,i]).filter(([b])=>b.s===k).map(([b,i])=>`<label class="sp-bk"><input type="checkbox" id="spb-${b.c}" value="${i}"${isRead(i)?" checked":""}><span class="mini">${coverHtml(b.c,b.title,b.col)}</span><span><b>${esc(b.title)}</b><small>Book ${b.n} · ${b.year}</small></span></label>`).join("")}</fieldset>`).join("");
+ spCount()}
+function spCount(){const n=document.querySelectorAll("#spd-opts input:checked").length;$("#spd-count").textContent=n===MAXL?"All 14 ticked: nothing will be blurred":n?`${n} of ${MAXL} ticked`:"Nothing ticked: spoilers from every book are blurred"}
+function spStrip(){const n=READS.size;
+ $("#sp-strip").innerHTML=`<span>Spoilers: <b>${ALL()?"Showing everything":n?`${n} of ${MAXL} books read`:"No books marked as read"}</b>${ALL()?"":". Blurred items come from books you haven't ticked. Tap one to peek."}</span><button class="lnk" data-open-sp>Change</button>`}
 document.addEventListener("click",e=>{const el=e.target.closest(".sp-hidden");if(!el)return;e.preventDefault();e.stopPropagation();
  const k=el.dataset.spk;SPK.add(k);el.classList.remove("sp-hidden");el.querySelectorAll(".sp-hidden").forEach(c=>{SPK.add(c.dataset.spk);c.classList.remove("sp-hidden")});
  document.querySelectorAll(`[data-sp-for="${k}"]`).forEach(n=>n.remove())},true);
 document.addEventListener("click",e=>{const r=e.target.closest("[data-reveal]");if(!r)return;const t=document.querySelector(`[data-spk="${r.dataset.reveal}"]`);if(t)t.click()});
 const spd=document.getElementById("spd");
-function openSp(){if(typeof spd.showModal==="function")spd.showModal();else spd.setAttribute("open","")}
+function openSp(){renderSpOpts();if(typeof spd.showModal==="function")spd.showModal();else spd.setAttribute("open","")}
 function closeSp(){if(spd.open){typeof spd.close==="function"?spd.close():spd.removeAttribute("open")}}
+function applySp(){READS.clear();document.querySelectorAll("#spd-opts input:checked").forEach(x=>READS.add(+x.value));spSet=true;saveReads();SPK.clear();closeSp();spStrip();show(current)}
 document.addEventListener("click",e=>{if(e.target.closest("#sp-open,[data-open-sp]"))openSp()});
-document.getElementById("spd-opts").addEventListener("click",e=>{const b=e.target.closest("[data-lv]");if(!b)return;spLevel=+b.dataset.lv;store.set("silverSpoiler",spLevel);SPK.clear();closeSp();spStrip();show(current)});
-spd.addEventListener("cancel",()=>{if(spLevel===null){spLevel=0;store.set("silverSpoiler",0);spStrip()}});
+document.getElementById("spd-opts").addEventListener("change",spCount);
+document.getElementById("spd-opts").addEventListener("click",e=>{const set=(sel,on)=>{document.querySelectorAll(sel).forEach(x=>x.checked=on);spCount()};
+ if(e.target.closest("[data-sp-all]"))set("#spd-opts input",true);
+ else if(e.target.closest("[data-sp-none]"))set("#spd-opts input",false);
+ else{const b=e.target.closest("[data-sp-ser]");if(b){const k=b.dataset.spSer,boxes=BOOKLIST.map((x,i)=>x.s===k?document.querySelector(`#spd-opts input[value="${i}"]`):null).filter(Boolean);const on=!boxes.every(x=>x.checked);boxes.forEach(x=>x.checked=on);spCount()}}});
+document.getElementById("spd-save").addEventListener("click",applySp);
+spd.addEventListener("cancel",e=>{if(!spSet){e.preventDefault();applySp()}});
 function coverStage(key,what){if(ALL()||SPK.has(key))return;const s=document.querySelector("#view .split");if(!s)return;s.classList.add("sp-hidden");s.dataset.spk=key;
  s.insertAdjacentHTML("beforebegin",`<div class="sp-note" data-sp-for="${key}"><span>This ${what} draws relationships from <b>every book</b>, so it will spoil who ends up with whom.</span><button class="chip" type="button" data-reveal="${key}">Show it anyway</button></div>`)}
 
@@ -951,8 +1097,8 @@ const CART='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 document.getElementById("readbooks").addEventListener("click",()=>{show("books");gq.blur()});
 
 /* ============ TABS ============ */
-const TABS=[["books","Book Guide"],["characters","Characters"],["world","Timeline & Towns"],["recaps","Recaps"],["family","Family Tree"],["map","Connections Map"]];
-const TSHORT={books:"Books",characters:"Cast",world:"Towns",recaps:"Recaps",family:"Family",map:"Map"};
+const TABS=[["books","Book Guide"],["couples","Couples"],["characters","Characters"],["world","Timeline & Towns"],["recaps","Recaps"],["family","Family Tree"],["map","Connections Map"]];
+const TSHORT={books:"Books",couples:"Couples",characters:"Cast",world:"Towns",recaps:"Recaps",family:"Family",map:"Map"};
 let current=store.get("silverTab","books");
 if(location.hash&&TABS.some(t=>t[0]===location.hash.slice(1)))current=location.hash.slice(1);
 if(!TABS.some(t=>t[0]===current))current="books";
@@ -962,12 +1108,13 @@ const TICON={
  world:'<path d="M3 20l6-11 4 6 3-4 5 9z"/><circle cx="17" cy="6" r="2"/>',
  recaps:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/>',
  family:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5V12M5 16.5V12h14v4.5"/>',
+ couples:'<path d="M12 20s-7-4.4-9-8.6C1.6 8.3 3.4 5 6.6 5c2 0 3.4 1.1 4.2 2.4h2.4C14 6.1 15.4 5 17.4 5c3.2 0 5 3.3 3.6 6.4C19 15.6 12 20 12 20z"/>',
  map:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.5 6.2 15.5 7.6M6.6 8.4 8.4 15.6M16.6 10.1 10.6 16.2"/>'};
 function renderTabs(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===current}" data-tab="${k}" aria-label="${l}"><svg class="tabicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TICON[k]}</svg><span class="tl-l">${l}</span><span class="ts">${TSHORT[k]}</span></button>`).join("")}
 let lastW=innerWidth;
 addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(Math.abs(innerWidth-lastW)<40)return;lastW=innerWidth;if(current==="family")renderFamily();if(current==="map")renderMap()},250)});
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)show(b.dataset.tab)});
-function show(t,after){current=t;store.set("silverTab",t);renderTabs();({books:renderBooks,characters:renderChars,world:renderWorld,recaps:renderRecaps,family:renderFamily,map:renderMap})[t]();window.scrollTo({top:0});if(after)requestAnimationFrame(after)}
+function show(t,after){current=t;store.set("silverTab",t);renderTabs();({books:renderBooks,couples:renderCouples,characters:renderChars,world:renderWorld,recaps:renderRecaps,family:renderFamily,map:renderMap})[t]();window.scrollTo({top:0});if(after)requestAnimationFrame(after)}
 function flash(el){if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),2200)}
 
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;go(b.dataset.go)});
@@ -977,7 +1124,39 @@ function go(ref){const i=ref.indexOf(":"),k=ref.slice(0,i),id=ref.slice(i+1);
  else if(k==="world"){show("world",()=>{const el=document.getElementById(id);if(el&&el.dataset.pl)selectPlace(el.dataset.pl);flash(el)})}
  else if(k==="recap"){recapBook=id;show("recaps")}
  else if(k==="fam"){famFocus=id;show("family")}
- else if(k==="map"){mapFocus=id;show("map")}}
+ else if(k==="map"){mapFocus=id;show("map")}
+ else if(k==="couple"){coupleSer="all";show("couples",()=>flash(document.getElementById("cp-"+id)))}
+ else if(k==="extra"){store.set("silverExtrasOpen",true);bookSer="all";show("books",()=>flash(document.getElementById("extrabox")))}}
+
+/* ============ BONUS EXTRAS ============
+   Free extras Elsie Silver shares on her own site (elsiesilver.com/extras). Each link opens her page for that extra,
+   which has the BookFunnel download. Reviewed 30 Nov 2026. */
+const EXTRAS_URL="https://www.elsiesilver.com/extras";
+const BONUS={
+ OR:["Bonus scene","https://www.elsiesilver.com/extras/off-to-the-races"],
+ PF:["Bonus scene","https://www.elsiesilver.com/extras/off-to-the-races-yxt3k-sbj4c"],
+ FR:["Bonus scene","https://www.elsiesilver.com/extras/off-to-the-races-yxt3k-sbj4c-sp7ns"],
+ FS:["Bonus scene","https://www.elsiesilver.com/extras/off-to-the-races-yxt3k-sbj4c-sp7ns-nyb87"],
+ FL:["Bonus scene","https://www.elsiesilver.com/extras/reckless-wgjnj-w7yg8"],
+ HE:["Bonus scene","https://www.elsiesilver.com/extras/reckless-wgjnj"],
+ PO:["Bonus scene","https://www.elsiesilver.com/extras/reckless-xjgc3"],
+ RE:["Bonus scene","https://www.elsiesilver.com/extras/reckless"],
+ HO:["Bonus scene","https://www.elsiesilver.com/extras/hopeless"],
+ WL:["Bonus scene","https://www.elsiesilver.com/extras/powerless-bonus-scene"],
+ WE:["Original songs","https://www.elsiesilver.com/extras/reckless-xjgc3-4rssa"],
+ WS:["Bonus scene","https://www.elsiesilver.com/extras/x5ia7xbe9wxofo61wmurzwomtenthl-l4cwh"],
+ WC:["Bonus scene","https://www.elsiesilver.com/extras/x5ia7xbe9wxofo61wmurzwomtenthl"],
+ FD:["Bonus scene","https://www.elsiesilver.com/extras/x5ia7xbe9wxofo61wmurzwomtenthl-99xz5"]
+};
+/* Extras that aren't tied to one book. after = the book to finish first (spoiler level). */
+const EXTRA_MORE=[
+ {s:"grr",title:"Out of the Gate",kind:"Free novella",after:"OR",note:"Gold Rush Ranch 1.5. A free download.",url:"https://www.elsiesilver.com/extras/off-to-the-races-yxt3k"},
+ {s:"grr",title:"Billie + Vaughn's Wedding",kind:"Wedding story",after:"OR",note:"Read after Off to the Races.",url:"https://www.elsiesilver.com/extras/off-to-the-races-yxt3k-sbj4c-sp7ns-nyb87-wc4hn"},
+ {s:"cs",title:"The Harvey Chapters",kind:"Bonus chapters",after:"HO",note:"Harvey Eaton's side of things. Best after the whole series.",url:"https://books.bookfunnel.com/TheHarveyChapters"},
+ {s:"cs",title:"Christmas in Chestnut Springs",kind:"Holiday novella",after:"HO",note:"Best after the whole series.",url:"https://www.elsiesilver.com/extras/holiday-novella"}
+];
+const EXT_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>';
+const bonusBtn=c=>BONUS[c]?`<a class="buybtn ghost" href="${BONUS[c][1]}" target="_blank" rel="noopener">${EXT_ICON}${esc(BONUS[c][0])}</a>`:"";
 
 /* ============ COVERS ============
    Cover images come from Open Library by ISBN. Each book lists editions in order of preference
@@ -1091,7 +1270,67 @@ function buildPoster(){const cv=document.getElementById("poster-cv");if(!cv||cv.
  items.filter(x=>x.b).forEach(({b})=>{(POSTER_IMG[b.c]??=loadCover(posterSrcs(b.c),false)).then(img=>{if(img){imgs[b.c]=img;redraw()}})});
  if(document.fonts)document.fonts.ready.then(redraw)}
 
+/* ============ WELCOME BANNER ============ */
+const HERO_BOOKS=["OR","FL","WL","FD"];
+function heroHTML(){
+ const cov=HERO_BOOKS.map((c,i)=>{const b=BOOKLIST[bi(c)];return `<button class="hero-cv hc${i}" data-go="book:${c}" aria-label="${esc(b.title)}, ${esc(SERIES[b.s].name)} 1">${coverHtml(c,b.title,b.col)}</button>`}).join("");
+ return `<section class="hero" aria-label="Welcome"><div class="hero-txt"><p class="eyebrow">Elsie Silver · a fan companion</p><h2 class="hero-h">Welcome to <span>Elsie Silver country</span></h2>
+ <p>Four small towns, one big found family, and a lot of cowboys. Books, cast, places, recaps and who's tied to whom, all spoiler-safe.</p>
+ <div class="stats"><span><b>${BOOKLIST.length}</b> books</span><span><b>${CHARS.length}</b> characters</span><span><b>${COUPLES.length}</b> couples</span><span><b>${EDGES.length}</b> connections</span></div>
+ <div class="hero-act"><button class="buybtn" data-go="book:FL">Start with Flawless</button><button class="buybtn ghost" data-tab-go="characters">Meet the cast</button><button class="buybtn ghost" data-tab-go="recaps">Catch me up</button></div></div>
+ <div class="hero-covers">${cov}</div></section>`}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-tab-go]");if(t)show(t.dataset.tabGo)});
+
+try{localStorage.removeItem("silverRead")}catch(e){}
+/* ============ COVER SHELF ============ */
+const CHEV_L='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+const CHEV_R='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+function shelfHTML(inSer){
+ const items=BOOKLIST.map((b,i)=>[b,i]).filter(([b])=>inSer(b.s)).map(([b,i])=>`<li><button class="sh" data-go="book:${b.c}" aria-label="${i+1}. ${esc(b.title)}, ${b.year}"><span class="num" style="background:${SERCOL[b.s]}">${i+1}</span>${coverHtml(b.c,b.title,b.col)}<span class="tt">${esc(b.title)}</span><span class="yy">Book ${b.n} · ${b.year}</span></button></li>`);
+ if(inSer("el"))items.push(`<li><button class="sh soon" data-go="book:next" aria-label="${esc(UPCOMING.title)}, coming ${esc(UPCOMING.date)}"><div class="cover">Coming ${esc(UPCOMING.date)}</div><span class="tt">${esc(UPCOMING.title)}</span><span class="yy">Emerald Lake 2</span></button></li>`);
+ return `<section class="shelf-wrap" aria-label="Book covers in reading order"><div class="shelf-head"><h3>The shelf</h3><span>In reading order</span><div class="shelf-nav"><button type="button" id="sh-prev" aria-label="Scroll back">${CHEV_L}</button><button type="button" id="sh-next" aria-label="Scroll forward">${CHEV_R}</button></div></div><ul class="shelf" id="shelf" tabindex="0">${items.join("")}</ul></section>`}
+function wireShelf(){const sh=document.getElementById("shelf");if(!sh)return;const pv=document.getElementById("sh-prev"),nx=document.getElementById("sh-next");
+ const step=()=>Math.max(sh.clientWidth*.8,140),beh=()=>matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+ const sync=()=>{pv.disabled=sh.scrollLeft<4;nx.disabled=sh.scrollLeft+sh.clientWidth>=sh.scrollWidth-4};
+ pv.addEventListener("click",()=>sh.scrollBy({left:-step(),behavior:beh()}));nx.addEventListener("click",()=>sh.scrollBy({left:step(),behavior:beh()}));
+ sh.addEventListener("keydown",e=>{if(e.target!==sh)return;if(e.key==="ArrowRight"){e.preventDefault();sh.scrollBy({left:step(),behavior:beh()})}else if(e.key==="ArrowLeft"){e.preventDefault();sh.scrollBy({left:-step(),behavior:beh()})}});
+ sh.addEventListener("scroll",sync,{passive:true});requestAnimationFrame(sync)}
+
+/* ============ COUPLES ============ */
+const COUPLES=[["OR","vaughn","billie"],["PF","cole","violet"],["FR","stefan","mira"],["FS","griffin","nadia"],["FL","rhett","summer"],["HE","cade","willa"],["PO","jasper","sloane"],["RE","theo","winter"],["HO","beau","bailey"],["WL","ford","rosie"],["WE","west","skylar"],["WS","rhys","tabitha"],["WC","bash","gwen"],["FD","emmett","julia"]];
+const HEART=c=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="${c}" d="M12 21s-7.5-4.7-9.6-9.2C.9 8.5 2.9 4.8 6.5 4.8c2.2 0 3.7 1.2 4.5 2.6h2c.8-1.4 2.3-2.6 4.5-2.6 3.6 0 5.6 3.7 4.1 7C19.5 16.3 12 21 12 21z"/></svg>`;
+const firstName=id=>nm(id).replace(/^Dr\. /,"").split(" ")[0];
+let coupleSer=store.get("silverCoupleSer","all");
+if(!["all","grr","cs","rh","el"].includes(coupleSer))coupleSer="all";
+function renderCouples(){
+ const v=$("#view");store.set("silverCoupleSer",coupleSer);
+ const inSer=s=>coupleSer==="all"||coupleSer===s;
+ const chips=[["all","All four series"],["grr","Gold Rush Ranch"],["cs","Chestnut Springs"],["rh","Rose Hill"],["el","Emerald Lake"]].map(([k,l])=>`<button class="chip" data-cs="${k}" aria-pressed="${coupleSer===k}">${k!=="all"?sw(k):""}${esc(l)}</button>`).join("");
+ const list=COUPLES.filter(([c])=>inSer(BOOKLIST[bi(c)].s));
+ const tiles=list.map(([c,a,b])=>{const bk=BOOKLIST[bi(c)],col=SERCOL[bk.s],key="cp-"+c;
+  const body=`<p class="names"><button data-go="char:${a}">${esc(firstName(a))}</button>${HEART(col)}<button data-go="char:${b}">${esc(firstName(b))}</button></p>
+   <span class="meta">${esc(bk.title)} · ${esc(SERIES[bk.s].name)} ${bk.n}</span>
+   <div class="tropes">${bk.trope.split(" · ").map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+   <div class="cp-links"><button class="lnk" data-go="book:${c}">Book</button> · <button class="lnk" data-go="recap:${c}">Recap</button>${BONUS[c]?` · <a class="lnk" href="${BONUS[c][1]}" target="_blank" rel="noopener">Bonus</a>`:""}</div>`;
+  return `<article class="cp" id="${key}"><button class="stage-c" data-go="book:${c}" style="background:linear-gradient(to bottom,${col}33,${col}0d)" aria-label="${esc(bk.title)}">${coverHtml(c,bk.title,bk.col)}</button><div class="body">${sp(hideItem(bi(c)),key,body,"div")}</div></article>`}).join("");
+ v.innerHTML=`<p class="eyebrow">Who ends up with whom</p><h2>Couples</h2>
+ <p class="lede">Every main couple across the four series, in reading order. Tap a name for their profile, or the cover for the book.</p>
+ <div class="controls" role="group" aria-label="Filter by series">${chips}<span class="count">${list.length} couple${list.length===1?"":"s"}</span></div>
+ <div class="couples">${tiles}</div>`;
+ v.querySelectorAll("[data-cs]").forEach(x=>x.addEventListener("click",()=>{coupleSer=x.dataset.cs;renderCouples()}));
+}
+
 /* ============ BOOK GUIDE ============ */
+function extrasBox(){
+ const inSer=s=>bookSer==="all"||bookSer===s,open=store.get("silverExtrasOpen",false);
+ const rows=s=>[...BOOKLIST.filter(b=>b.s===s&&BONUS[b.c]).map(b=>({t:b.title,k:BONUS[b.c][0],u:BONUS[b.c][1],after:b.c,s})),
+  ...EXTRA_MORE.filter(x=>x.s===s).map(x=>({t:x.title,k:x.kind+" · "+x.note,u:x.url,after:x.after,s}))]
+  .map((x,i)=>`<li><span class="d" style="background:${SERCOL[s]}"></span><span class="ti">${sp(hideField(bi(x.after))&&/Wedding/.test(x.t),"ex-"+s+i,`<a href="${x.u}" target="_blank" rel="noopener">${esc(x.t)}</a>`)}<span class="k">${esc(x.k)}</span></span></li>`).join("");
+ const groups=["grr","cs","rh","el"].filter(inSer);
+ const n=groups.reduce((a,s)=>a+BOOKLIST.filter(b=>b.s===s&&BONUS[b.c]).length+EXTRA_MORE.filter(x=>x.s===s).length,0);
+ return `<details class="orderbox" id="extrabox"${open?" open":""}><summary><span class="t">Free bonus extras</span><span class="c">${n} from Elsie's site</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+ ${groups.map(s=>`<p class="extras-h">${esc(SERIES[s].name)}</p><ul class="extras">${rows(s)}</ul>`).join("")}
+ <p class="extras-foot">Bonus scenes are best read after the book they belong to. Each link opens the extra on <a class="lnk" href="${EXTRAS_URL}" target="_blank" rel="noopener">elsiesilver.com/extras</a>, where the free download is hosted by BookFunnel.</p></details>`}
 let bookSer=store.get("silverBookSer","all");
 if(!["all","grr","cs","rh","el"].includes(bookSer))bookSer="all";
 function renderBooks(){
@@ -1100,26 +1339,27 @@ function renderBooks(){
  const order=[];
  BOOKLIST.forEach((b,i)=>{if(!inSer(b.s))return;
   order.push(`<li><span class="n">${i+1}</span><span class="d" style="background:${SERCOL[b.s]}"></span><span class="ti"><button class="lnk" data-go="book:${b.c}">${esc(b.title)}</button></span><span class="y">${b.year}</span></li>`);
-  if(b.c==="OR")order.push(`<li class="opt"><span class="n">1.5</span><span class="d" style="background:${SERCOL.grr}"></span><span class="ti">Out of the Gate (optional novella)</span><span class="y">2021</span></li>`)});
+  if(b.c==="OR")order.push(`<li class="opt"><span class="n">1.5</span><span class="d" style="background:${SERCOL.grr}"></span><span class="ti"><a class="lnk" href="${EXTRA_MORE[0].url}" target="_blank" rel="noopener" style="text-decoration:none;color:var(--fg)">Out of the Gate</a> (optional novella, free)</span><span class="y">2021</span></li>`)});
  if(inSer("el"))order.push(`<li class="soon"><span class="n">·</span><span class="d" style="background:${SERCOL.el}"></span><span class="ti"><button class="lnk" data-go="book:next">${esc(UPCOMING.title)}</button> (coming)</span><span class="y">2027</span></li>`);
  const nBooks=BOOKLIST.filter(b=>inSer(b.s)).length;
  const orderOpen=store.get("silverOrderOpen",false);
  const groups=Object.keys(SERIES).filter(s=>inSer(s)&&BOOKLIST.some(b=>b.s===s));
  const serChips=[["all","All four series"],["grr","Gold Rush Ranch"],["cs","Chestnut Springs"],["rh","Rose Hill"],["el","Emerald Lake"]].map(([k,l])=>`<button class="chip" data-bs="${k}" aria-pressed="${bookSer===k}">${k!=="all"?sw(k):""}${esc(l)}</button>`).join("");
- v.innerHTML=`<p class="eyebrow">Start here</p><h2>Book Guide</h2>
+ v.innerHTML=`${heroHTML()}<p class="eyebrow">Start here</p><h2>Book Guide</h2>
  <p class="lede">All four series share one world: the Eatons of Chestnut Springs are the hub, and characters cross between towns. Every book stands alone, but this order (publication order) gives you every cameo in the right sequence. Premises only here; full plots live in Recaps.</p>
  <p class="note">Starting with Flawless? That's where most readers begin, and it works fine. You'll just meet Violet, Cole and the Gold Rush crew already paired up.</p>
  <div class="controls" role="group" aria-label="Filter by series">${serChips}</div>
- <details class="orderbox" id="orderbox"${orderOpen?" open":""}><summary><span class="t">Reading order</span><span class="c"><span class="long">${bookSer==="all"?"All four series":esc(SERIES[bookSer].name)} · </span>${nBooks} books</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ol class="order">${order.join("")}</ol>${posterHTML()}</details>
+ ${shelfHTML(inSer)}
+ ${extrasBox()}
  ${groups.map(s=>`<div class="group-h"><h3>${sw(s)}${esc(SERIES[s].name)}</h3><span>${esc(SERIES[s].town)}</span></div>
  <div class="grid wide">${BOOKLIST.filter(b=>b.s===s).map(b=>{const key="bk-"+b.c,i=bi(b.c);
   const body=`<p class="eyebrow">Read ${ord(i+1)} · ${esc(SERIES[b.s].name)} ${b.n} · ${b.year}</p><h3>${esc(b.title)}</h3><p class="trope">${esc(b.trope)}</p><p class="bk-plot">${esc(b.plot)}</p><span class="lbl" style="margin-top:10px">Main characters</span><div class="castlist">${b.cast.map(charLink).join("")}</div>`;
   return `<article class="card" id="b-${b.c}"><div class="bookcard">${coverHtml(b.c,b.title,b.col)}<div>${sp(b.sp>=0&&hideField(b.sp),key,body,"div")}
-  <div class="bk-actions"><a class="buybtn" href="${affUrl(b.title)}" target="_blank" rel="${affRel}">${CART}Buy the book</a><button class="buybtn ghost" data-go="recap:${b.c}">Recap</button></div></div></div></article>`}).join("")}
+  <div class="bk-actions"><a class="buybtn" href="${affUrl(b.title)}" target="_blank" rel="${affRel}">${CART}Buy the book</a><button class="buybtn ghost" data-go="recap:${b.c}">Recap</button>${bonusBtn(b.c)}</div></div></div></article>`}).join("")}
   ${s==="el"?`<article class="card" id="b-next" style="border-style:dashed"><div class="bookcard">${coverHtml("next",UPCOMING.title,"#7a8a99")}<div><p class="eyebrow">Coming · Emerald Lake 2 · ${UPCOMING.date}</p><h3>${esc(UPCOMING.title)}</h3>${sp(hideItem(bi("FD")),"bk-next",`<p class="bk-plot">${esc(UPCOMING.note)}</p>`,"div")}<div class="bk-actions"><a class="buybtn" href="${affUrl(UPCOMING.title)}" target="_blank" rel="${affRel}">${CART}Pre-order</a></div></div></div></article>`:""}</div>`).join("")}`;
  v.querySelectorAll("[data-bs]").forEach(b=>b.addEventListener("click",()=>{bookSer=b.dataset.bs;renderBooks()}));
- $("#orderbox").addEventListener("toggle",e=>{store.set("silverOrderOpen",e.target.open);if(e.target.open)buildPoster()});
- if(orderOpen)buildPoster();
+ wireShelf();
+ $("#extrabox").addEventListener("toggle",e=>store.set("silverExtrasOpen",e.target.open));
 }
 
 /* ============ CHARACTERS ============ */
@@ -1180,6 +1420,57 @@ function renderChars(){
 /* ============ TIMELINE & TOWNS ============ */
 let placeSel=null;
 function selectPlace(id){placeSel=id;document.querySelectorAll("[data-pl]").forEach(n=>n.classList.toggle("on",n.dataset.pl===id))}
+/* Illustrated map of Elsie Silver country. A fan-made picture, not to scale: towns are fictional and placed by clues. */
+const MAPPIN={"pl-van":{c:"#6d7a86",dx:-12,dy:20,a:"end",sub:"Real city"},"pl-ruby":{c:SERCOL.grr,dx:14,dy:16,a:"start",sub:"Gold Rush Ranch"},"pl-rose":{c:SERCOL.rh,dx:0,dy:26,a:"middle",sub:"Rose Hill series"},
+ "pl-emerald":{c:SERCOL.el,dx:-14,dy:-22,a:"end",sub:"Emerald Lake series"},"pl-cal":{c:"#6d7a86",dx:14,dy:-14,a:"start",sub:"Real city"},"pl-chestnut":{c:SERCOL.cs,dx:14,dy:22,a:"start",sub:"Chestnut Springs series"}};
+function illustratedMap(){
+ let seed=5;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ const pk=(x,y,w)=>`<use href="#pk" x="${(x-w/2).toFixed(1)}" y="${(y-w*.75).toFixed(1)}" width="${w}" height="${(w*.75).toFixed(1)}"/>`;
+ const tr=(x,y,h)=>`<use href="#tr" x="${(x-h*.35).toFixed(1)}" y="${(y-h).toFixed(1)}" width="${(h*.7).toFixed(1)}" height="${h}"/>`;
+ // Rocky Mountains along the BC/Alberta border, back row then front row
+ let peaks="";for(let i=0;i<=22;i++){const t=i/22,x=398+t*82+(rnd()-.5)*10,y=62+t*270+(rnd()-.5)*8;peaks+=pk(x+12,y-6,22+rnd()*10)}
+ for(let i=0;i<=20;i++){const t=i/20,x=390+t*80+(rnd()-.5)*12,y=74+t*270+(rnd()-.5)*8;peaks+=pk(x,y,28+rnd()*14)}
+ // interior and coast ranges
+ [[300,150],[330,175],[270,190],[310,215],[245,150],[355,120],[150,300],[176,318],[132,326],[200,280],[226,300]].forEach(([x,y])=>peaks+=pk(x+(rnd()-.5)*6,y,18+rnd()*10));
+ // forests in BC
+ let trees="";[[120,200,16],[170,230,14],[210,250,12],[260,280,12],[230,350,14],[300,380,12],[360,360,12],[150,410,10],[270,410,10],[380,300,8],[200,130,10],[140,140,10]].forEach(([cx,cy,n])=>{for(let i=0;i<n;i++){trees+=tr(cx+(rnd()-.5)*46,cy+(rnd()-.5)*28,9+rnd()*6)}});
+ // prairie furrows in Alberta
+ let furrows="";for(let i=0;i<14;i++){const y=300+i*10;furrows+=`<path d="M${520+i*3} ${y} Q 580 ${y-6} 640 ${y-2}" stroke="#d2bf86" stroke-width="2" fill="none" opacity=".7"/>`}
+ const pins=PLACES.map((p,i)=>{const m=MAPPIN[p.id]||{c:"#6d7a86",dx:12,dy:0,a:"start",sub:""};
+  return `<g class="pin" data-pl="${p.id}" tabindex="0" role="button" aria-label="${esc(p.name)}"><circle class="hit" cx="${p.x}" cy="${p.y-18}" r="22"/><path class="drop" fill="${m.c}" d="M${p.x} ${p.y} c-9 -12 -13 -18 -13 -24 a13 13 0 1 1 26 0 c0 6 -4 12 -13 24z"/><text x="${p.x}" y="${p.y-20}" text-anchor="middle" style="font-family:var(--mono);font-size:10px;fill:#fff">${i+1}</text><text class="lab" x="${p.x+m.dx}" y="${p.y+m.dy}" text-anchor="${m.a}">${esc(p.name)}</text>${m.sub?`<text class="lab sub" x="${p.x+m.dx}" y="${p.y+m.dy+12}" text-anchor="${m.a}">${esc(m.sub)}</text>`:""}</g>`}).join("");
+ return `<defs>
+  <symbol id="pk" viewBox="0 0 40 30"><path d="M0 30 L20 0 L40 30Z" fill="#8b9cab"/><path d="M20 0 L40 30 L25 30 L23 14Z" fill="#6c7f92"/><path d="M20 0 L13 10.5 L17 9 L20 12 L23 9 L27 10.5Z" fill="#fbfaf5"/></symbol>
+  <symbol id="tr" viewBox="0 0 14 20"><path d="M7 0 L13 9 L10 9 L14 15 L0 15 L4 9 L1 9Z" fill="#4f7350"/><path d="M7 0 L13 9 L10 9 L14 15 L7 15Z" fill="#3e5e42"/><rect x="6" y="15" width="2" height="5" fill="#6b4f36"/></symbol>
+  <pattern id="waves" width="40" height="16" patternUnits="userSpaceOnUse"><path d="M0 10 q5 -5 10 0 t10 0" stroke="#8fb6ca" stroke-width="1.4" fill="none"/></pattern>
+  <linearGradient id="bcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe2c4"/><stop offset="1" stop-color="#cfd6b2"/></linearGradient>
+  <linearGradient id="abg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe1b5"/><stop offset="1" stop-color="#e7d29c"/></linearGradient>
+ </defs>
+ <rect width="680" height="460" fill="#a8c9d9"/><rect width="680" height="460" fill="url(#waves)" opacity=".8"/>
+ <path d="M70 40 L400 40 L400 120 L478 250 L478 460 L52 460 L84 400 L66 372 L88 350 L60 300 L92 260 L70 220 L100 170 L74 120 L104 80 Z" fill="url(#bcg)" stroke="#8a8a6a" stroke-width="1.5"/>
+ <path d="M400 40 L680 40 L680 460 L478 460 L478 250 L400 120 Z" fill="url(#abg)" stroke="#8a8a6a" stroke-width="1.5"/>
+ <rect x="0" y="0" width="680" height="40" fill="#a8c9d9"/>
+ ${furrows}
+ <path d="M520 360 L640 352 M520 372 L640 364" stroke="#8b6b45" stroke-width="1.5"/>${[520,540,560,580,600,620,640].map(x=>`<rect x="${x-1}" y="${352+(640-x)/15}" width="2" height="14" fill="#8b6b45"/>`).join("")}
+ <path d="M60 330 C120 320 170 300 220 290 S300 250 330 230" stroke="#7fb1cc" stroke-width="3" fill="none" opacity=".9"/>
+ ${trees}
+ <ellipse cx="320" cy="330" rx="26" ry="10" fill="#7fb5d0"/><ellipse cx="314" cy="327" rx="12" ry="3" fill="#bfe0ee" opacity=".8"/>
+ <ellipse cx="412" cy="262" rx="18" ry="8" fill="#3fa48f"/><ellipse cx="408" cy="259" rx="8" ry="2.5" fill="#b8eadf" opacity=".8"/>
+ ${peaks}
+ <path d="M96 372 C200 360 280 330 330 318 S400 270 420 252 S500 262 548 268" fill="none" stroke="#6e6a5e" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+ <path d="M96 372 C200 360 280 330 330 318 S400 270 420 252 S500 262 548 268" fill="none" stroke="#f6efd9" stroke-width="1.4" stroke-dasharray="6 6"/>
+ <text class="note-t lab" x="205" y="338" transform="rotate(-10 205 338)">Trans-Canada Highway</text>
+ <g transform="translate(172 372)"><ellipse rx="17" ry="8" fill="#a77b52"/><ellipse rx="11" ry="4" fill="#cfd6b2"/><ellipse rx="17" ry="8" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="2 2"/></g>
+ <g transform="translate(546 326)"><path d="M0 0 L9 -8 L18 0 L18 12 L0 12Z" fill="#a33f32"/><rect x="6" y="5" width="6" height="7" fill="#f2e6cf"/><path d="M28 12 L30 -14 L32 12" stroke="#6b5a44" stroke-width="1.5" fill="none"/><path d="M30 -14 l-7 -3 M30 -14 l7 -3 M30 -14 l-3 7 M30 -14 l3 -7" stroke="#6b5a44" stroke-width="1.5"/></g>
+ <g fill="#6b7480"><rect x="88" y="378" width="5" height="12"/><rect x="94" y="372" width="5" height="18"/><rect x="100" y="380" width="6" height="10"/><rect x="560" y="258" width="5" height="12"/><rect x="566" y="250" width="4" height="20"/><path d="M572 270 L573 244 L574 270Z"/><rect x="576" y="262" width="6" height="8"/></g>
+ <text class="reg-t" x="235" y="96" text-anchor="middle">BRITISH COLUMBIA</text>
+ <text class="reg-t" x="575" y="96" text-anchor="middle">ALBERTA</text>
+ <text class="note-t" x="455" y="150" transform="rotate(64 455 150)" style="font-size:12px;letter-spacing:.12em">ROCKY MOUNTAINS</text>
+ <text class="sea-t" x="22" y="230" transform="rotate(-90 22 230)" text-anchor="middle">PACIFIC OCEAN</text>
+ <g transform="translate(626 404)"><circle r="22" fill="#f3ecd6" stroke="#8a8a6a"/><path d="M0 -18 L5 0 L0 18 L-5 0Z" fill="#22374f"/><path d="M0 -18 L5 0 L-5 0Z" fill="#b8436b"/><text y="-25" text-anchor="middle" style="font-size:11px">N</text></g>
+ <g transform="translate(476 14)"><rect x="-4" width="200" height="22" rx="3" fill="#22374f"/><text x="96" y="15.5" text-anchor="middle" style="fill:#f6efe3;font-size:13px;letter-spacing:.08em">Elsie Silver country</text></g>
+ ${pins}
+ <text class="note-t lab" x="470" y="452" text-anchor="end">Las Vegas (bull-riding finals) is far to the south ↓</text>`}
+
 function renderWorld(){
  const v=$("#view");
  const towns=TOWNS.map(t=>{const f=bi(t.b);
@@ -1196,19 +1487,8 @@ function renderWorld(){
  <p class="note">Filled dots are books, in reading order. The series overlap in time, so the in-world order is approximate.</p>
  <ol class="tl">${tl}</ol>
  <h3 class="sec-h">The map</h3>
- <p class="note">Fan-made schematic, not to scale. Vancouver and Calgary are real; the towns are fictional and placed by the clues in the books. Tap a pin.</p>
- <div class="mapwrap"><div class="mapsvg"><svg viewBox="0 0 680 460" role="img" aria-label="Schematic map of British Columbia and Alberta with the four towns">
-  <rect class="sea" width="680" height="460"/>
-  <text x="30" y="250" class="sm">Pacific Ocean</text>
-  <path class="land" d="M70 40 L400 40 L400 120 L478 250 L478 440 L60 440 L84 400 L66 372 L88 350 L60 300 L92 260 L70 220 L100 170 L74 120 L104 80 Z" style="fill:${SERCOL.grr}22"/>
-  <path class="land" d="M400 40 L640 40 L640 440 L478 440 L478 250 L400 120 Z" style="fill:${SERCOL.cs}22"/>
-  <path d="M400 70 L420 110 L436 130 L450 170 L462 200 L474 240 L478 300" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
-  <text x="250" y="120" text-anchor="middle" style="font-family:var(--display);font-size:16px;fill:var(--muted)">British Columbia</text>
-  <text x="560" y="120" text-anchor="middle" style="font-family:var(--display);font-size:16px;fill:var(--muted)">Alberta</text>
-  <text x="432" y="180" class="sm" transform="rotate(62 432 180)">Rocky Mountains</text>
-  <path d="M96 372 C200 360 280 330 330 318 S400 270 420 252 S500 262 548 268" fill="none" stroke="var(--bronze)" stroke-width="2" stroke-dasharray="6 5" opacity=".7"/>
-  ${pins}
-  <text x="636" y="452" text-anchor="end" class="sm">Las Vegas (finals) is far to the south</text>
+ <p class="note">Fan-made illustrated map, not to scale. Vancouver and Calgary are real; the towns are fictional and placed by the clues in the books. Tap a pin.</p>
+ <div class="mapwrap"><div class="mapsvg imap"><svg viewBox="0 0 680 460" role="img" aria-label="Illustrated map of British Columbia and Alberta with the four towns">${illustratedMap()}
  </svg></div>
  <div class="places">${PLACES.map((p,i)=>`<button class="place" id="${p.id}" data-pl="${p.id}"><span class="n">${i+1}</span><b>${esc(p.name)}</b><br><span style="color:var(--muted)">${esc(p.d)}</span></button>`).join("")}</div></div>`;
  v.querySelectorAll("[data-pl]").forEach(n=>{n.addEventListener("click",()=>{selectPlace(n.dataset.pl);if(n.tagName!=="BUTTON")flash(document.getElementById(n.dataset.pl))});
@@ -1221,19 +1501,20 @@ let recapBook=store.get("silverRecap","OR");
 function renderRecaps(){
  const v=$("#view");store.set("silverRecap",recapBook);
  const b=BOOKLIST.find(x=>x.c===recapBook)||BOOKLIST[0],r=RECAPS[b.c],idx=bi(b.c),key="rc-"+b.c;
- const body=`<p class="eyebrow">${esc(SERIES[b.s].name)} ${b.n} · ${b.year}</p><h3>${esc(b.title)}</h3>
-  <h4>Where it starts</h4><p>${esc(r.start)}</p>
+ const head=`<div class="rc-head" style="--bc:${b.col}">${coverHtml(b.c,b.title,b.col)}<div><p class="eyebrow">${esc(SERIES[b.s].name)} ${b.n} · ${b.year} · read ${ord(idx+1)}</p><h3>${esc(b.title)}</h3><p class="trope">${esc(b.trope)}</p></div></div>`;
+ const body=`<h4>Where it starts</h4><p>${esc(r.start)}</p>
   <h4>What happens</h4><ul>${r.events.map(e=>`<li>${esc(e)}</li>`).join("")}</ul>
   <h4>How it ends</h4><p>${esc(r.end)}</p>
   <div class="remember"><h4>Remember this going into the next book</h4><ul>${r.remember.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>`;
  const hid=hideField(idx);
- const chips=Object.keys(SERIES).filter(s=>BOOKLIST.some(x=>x.s===s)).map(s=>`<div class="rc-row"><span class="rc-s">${sw(s)}${esc(SERIES[s].name)}</span>${BOOKLIST.filter(x=>x.s===s).map(x=>`<button class="chip" data-rb="${x.c}" aria-pressed="${x.c===b.c}">${esc(x.title.replace(/^(A|The) /,""))}</button>`).join("")}</div>`).join("");
+ const chips=Object.keys(SERIES).filter(s=>BOOKLIST.some(x=>x.s===s)).map(s=>`<div class="rc-row"><span class="rc-s">${sw(s)}${esc(SERIES[s].name)}</span>${BOOKLIST.filter(x=>x.s===s).map(x=>`<button class="chip rc-chip" data-rb="${x.c}" aria-pressed="${x.c===b.c}"><span class="mini">${coverHtml(x.c,x.title,x.col)}</span>${esc(x.title.replace(/^(A|The) /,""))}</button>`).join("")}</div>`).join("");
  v.innerHTML=`<p class="eyebrow">Previously, in Chestnut Springs…</p><h2>Book Recaps</h2>
  <p class="lede">Full-spoiler summaries for when the next release is a year away and you've forgotten everything. Pick the book you just finished.</p>
  <div class="rc-chips">${chips}</div>
  ${hid&&!SPK.has(key)?`<div class="sp-note" data-sp-for="${key}"><span>This recap spoils <b>all of ${esc(b.title)}</b>, which you haven't finished.</span><button class="chip" type="button" data-reveal="${key}">Show it anyway</button></div>`:""}
- <article class="card recap">${sp(hid,key,body,"div")}</article>
- <p class="links">${idx>0?`<button class="lnk" data-rb="${BOOKLIST[idx-1].c}">← ${esc(BOOKLIST[idx-1].title)}</button>`:""}${idx<BOOKLIST.length-1?` &nbsp; <button class="lnk" data-rb="${BOOKLIST[idx+1].c}">${esc(BOOKLIST[idx+1].title)} →</button>`:""} · <a class="lnk" href="${affUrl(b.title)}" target="_blank" rel="${affRel}">Buy ${esc(b.title)}</a></p>`;
+ <article class="card recap">${head}${sp(hid,key,body,"div")}</article>
+ <div class="rc-nav">${idx>0?(p=>`<button data-rb="${p.c}"><span class="mini">${coverHtml(p.c,p.title,p.col)}</span><span><small>Previous</small><b>${esc(p.title)}</b></span></button>`)(BOOKLIST[idx-1]):"<span></span>"}${idx<BOOKLIST.length-1?(n=>`<button class="nx" data-rb="${n.c}"><span><small>Up next</small><b>${esc(n.title)}</b></span><span class="mini">${coverHtml(n.c,n.title,n.col)}</span></button>`)(BOOKLIST[idx+1]):""}</div>
+ <p class="rc-more"><a class="lnk" href="${affUrl(b.title)}" target="_blank" rel="${affRel}">Buy ${esc(b.title)}</a>${BONUS[b.c]?` · <a class="lnk" href="${BONUS[b.c][1]}" target="_blank" rel="noopener">Read the free ${esc(BONUS[b.c][0].toLowerCase())}</a>`:""}</p>`;
  v.querySelectorAll("[data-rb]").forEach(x=>x.addEventListener("click",()=>{recapBook=x.dataset.rb;renderRecaps();window.scrollTo({top:0})}));
 }
 
@@ -1319,7 +1600,7 @@ function renderMap(){
  <div class="legend"><span><i style="background:var(--fam)"></i>Family</span><span><i style="background:var(--love)"></i>Couples</span><span><i style="background:var(--friend)"></i>Friends</span><span><i style="background:var(--ally)"></i>Allies &amp; work</span><span><i style="background:var(--foe)"></i>Rivals &amp; enemies</span></div>
  <div class="split"><div class="stage" id="mstage"></div><aside class="panel" id="mpanel"></aside></div>
  <h3 class="sec-h">How the series connect</h3>
- <div class="xover">${XOVER.map((x,i)=>`<div class="era" id="xo-${i}" style="border-left-color:${SERCOL[x.a]}"><div class="when">${esc(serName(x.a))} ↔ ${esc(serName(x.b))}</div><h3>${esc(x.t)}</h3>${sp(hideField(risk(x.d,bi(x.bk))),"xo-"+i,`<p style="margin:2px 0 0;color:var(--muted)">${esc(x.d)}</p>`,"div")}</div>`).join("")}</div>`;
+ <div class="xover">${XOVER.map((x,i)=>`<div class="era" id="xo-${i}" style="border-left-color:${SERCOL[x.a]}"><div class="when">${esc(serName(x.a))} ↔ ${esc(serName(x.b))}</div>${sp(hideField(risk(x.t+" "+x.d,bi(x.bk))),"xo-"+i,`<h3>${esc(x.t)}</h3><p style="margin:2px 0 0;color:var(--muted)">${esc(x.d)}</p>`,"div")}</div>`).join("")}</div>`;
  $("#mser").value=mapState.series;
  const cw=$("#mstage").clientWidth||980,narrow=cw<700;
  let links=EDGES.map(e=>[...e]);
@@ -1360,6 +1641,9 @@ const INDEX=[
  ...TOWNS.map(t=>({f:0,k:"Town",t:t.name,s:`${SERIES[t.s].name} · ${t.hub}`,hay:[t.name,t.hub,t.d,SERIES[t.s].name,t.places.map(p=>p[0]).join(" ")].join(" "),go:"world:"+t.id})),
  ...TOWNS.flatMap(t=>t.places.map(([n,d,b,flag])=>({f:bi(b),hf:flag?bi(b):-1,k:"Place",t:n,s:t.name,hay:[n,d,t.name].join(" "),go:"world:"+t.id}))),
  ...TIMELINE.map((x,i)=>({f:bi(x[3]),hf:x[4]?-1:bi(x[3]),k:"Timeline",t:x[1],s:x[0],hay:x.slice(0,3).join(" "),go:"world:tl-"+i})),
+ ...BOOKLIST.filter(b=>BONUS[b.c]).map(b=>({f:0,k:"Extra",t:b.title+" "+BONUS[b.c][0].toLowerCase(),s:"Free from Elsie's site",hay:[b.title,BONUS[b.c][0],"bonus extra epilogue free"].join(" "),go:"extra:"})),
+ ...EXTRA_MORE.map(x=>({f:0,hf:/Wedding/.test(x.title)?bi(x.after):-1,k:"Extra",t:x.title,s:x.kind,hay:[x.title,x.kind,x.note,"bonus extra free"].join(" "),go:"extra:"})),
+ ...COUPLES.map(([c,a,b])=>({f:bi(c),k:"Couple",t:firstName(a)+" & "+firstName(b),s:BOOKLIST[bi(c)].title,hay:[nm(a),nm(b),BOOKLIST[bi(c)].title,"couple"].join(" "),go:"couple:"+c})),
  ...PLACES.map(p=>({f:0,k:"Map",t:p.name,s:"On the map",hay:[p.name,p.d].join(" "),go:"world:"+p.id}))
 ];
 const gq=$("#gq"),gres=$("#gres");let gi=-1;
@@ -1380,7 +1664,7 @@ addEventListener("scroll",syncTop,{passive:true});syncTop();
 totop.addEventListener("click",()=>{scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});gq.blur()});
 
 spStrip();renderTabs();show(current);
-if(spLevel===null)openSp();
+if(!spSet)openSp();
 
 </script>
 <!-- Privacy-friendly visit counts (GoatCounter: no cookies, no personal data) -->
