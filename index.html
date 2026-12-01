@@ -1498,8 +1498,11 @@ function renderChars(){
   if(g==="none"){$("#clist").innerHTML=`<div class="grid">${list.map(charCard).join("")}</div>`;return}
   const keyOf=c=>g==="series"?c.s:(c.rev&&!revealed(c)?"unknown":c.role);
   const orderK=g==="series"?["grr","cs","rh","el"]:["lead","sup","bad","unknown"];
-  const label=k=>g==="series"?`${sw(k)}${esc(serName(k))} <span style="font-family:var(--body);font-size:.9rem;color:var(--muted)">· ${esc(SERIES[k].town)}</span>`:({lead:"Main characters",sup:"Supporting & family",bad:"Antagonists",unknown:"Not revealed yet"})[k];
-  $("#clist").innerHTML=orderK.map(k=>{const xs=list.filter(c=>keyOf(c)===k);return xs.length?`<div class="group-h"><h3>${label(k)}</h3><span>${xs.length}</span></div><div class="grid">${xs.map(charCard).join("")}</div>`:""}).join("")};
+  const label=k=>g==="series"?`${sw(k)}${esc(serName(k))}`:({lead:"Main characters",sup:"Supporting & family",bad:"Antagonists",unknown:"Not revealed yet"})[k];
+  const shown=orderK.filter(k=>list.some(c=>keyOf(c)===k)),castOpen=store.get("silverCastOpen",[]),forceOpen=shown.length===1||!!q;
+  const CHEV=`<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+  $("#clist").innerHTML=shown.map(k=>{const xs=list.filter(c=>keyOf(c)===k);return `<details class="ser-dd" data-ser="${k}"${forceOpen||castOpen.includes(k)?" open":""}><summary class="group-h"><h3>${label(k)}</h3><span>${g==="series"?esc(SERIES[k].town)+" · ":""}${xs.length} ${xs.length>1?"people":"person"}</span>${CHEV}</summary><div class="grid">${xs.map(charCard).join("")}</div></details>`}).join("");
+  if(!forceOpen)$("#clist").querySelectorAll(".ser-dd").forEach(d=>d.addEventListener("toggle",()=>{const o=new Set(store.get("silverCastOpen",[]));d.open?o.add(d.dataset.ser):o.delete(d.dataset.ser);store.set("silverCastOpen",[...o])}))};
  draw();
  $("#cq").addEventListener("input",e=>{charState.q=e.target.value;draw()});
  $("#cs").addEventListener("change",e=>{charState.ser=e.target.value;fillBooks();draw()});
