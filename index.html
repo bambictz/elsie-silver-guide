@@ -147,7 +147,7 @@ a.lnk,button.lnk{color:var(--accent);background:none;border:0;padding:0;font:inh
 .town{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .town-hero{position:relative;aspect-ratio:3/2;background:var(--sunk)}
 .town-pc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.town-art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.town-art{position:absolute;inset:0;width:100%;height:100%;display:none}
 .town-fan{position:absolute;right:14px;bottom:-18px;display:flex;align-items:flex-end}
 .tf{width:58px;margin-left:-18px;padding:0;border:0;background:none;cursor:pointer;transform:rotate(var(--r));transform-origin:50% 100%;transition:transform .2s;z-index:calc(1 + var(--i))}
 .tf .cover{border-radius:4px;box-shadow:0 8px 14px rgba(0,0,0,.35)}
@@ -1616,7 +1616,7 @@ function townArt(s){
   
   +[[20,112,26],[36,114,32],[380,112,30],[394,114,24]].map(([x,y,h])=>pine(x,y,h,"#3f6346")).join("")}
  const nm=(TOWNS.find(t=>t.s===s)||{}).name||"";
- return `<svg class="town-art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg><img class="town-pc" src="towns/${s}.jpg" alt="Illustrated postcard of ${esc(nm)}" loading="lazy" onerror="this.remove()">`}
+ return `<svg class="town-art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg><img class="town-pc" src="towns/${s}.jpg" alt="Illustrated postcard of ${esc(nm)}" decoding="async" onerror="this.previousElementSibling.style.display='block';this.remove()">`}
 
 function townsHTML(){
  return `<div class="towns">${TOWNS.map(t=>{
