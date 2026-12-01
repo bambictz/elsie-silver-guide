@@ -1351,6 +1351,7 @@ const POSTER_IMG={};
 const posterSrcs=c=>[...(LOCAL_COVERS[c]?[LOCAL_COVERS[c]]:[]),...(ISBNS[c]||[]).map(i=>`https://covers.openlibrary.org/b/isbn/${i}-L.jpg?default=false`)];
 const posterItems=sel=>[...BOOKLIST.map((b,i)=>({b:{c:b.c,title:b.title,year:b.year,s:b.s,n:b.n,order:i+1,col:b.col}})).filter(x=>sel==="all"||x.b.s===sel),
  ...(sel==="all"||sel==="el"?[{u:{title:UPCOMING.title,date:"Apr 2027",s:"el",n:2}}]:[])];
+const posterBox=()=>{const open=store.get("silverPosterOpen",false);return `<details class="orderbox" id="posterbox"${open?" open":""}><summary><span class="t">Reading order poster</span><span class="c">${bookSer==="all"?"All 14 books":esc(SERIES[bookSer].name)}<span class="long"> · download &amp; share</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>${posterHTML()}</details>`};
 const posterHTML=()=>`<figure class="poster"><a href="reading-order.html${bookSer==="all"?"":"#"+bookSer}" target="_blank" rel="noopener" aria-label="Open the reading order poster full size"><canvas id="poster-cv" role="img" aria-label="${bookSer==="all"?"Elsie Silver":esc(SERIES[bookSer].name)} reading order poster with book covers"></canvas></a><figcaption>Tap the poster to open it full size, where you can download it as a PNG to share.</figcaption></figure>`;
 function buildPoster(){const cv=document.getElementById("poster-cv");if(!cv||cv.dataset.built)return;cv.dataset.built="1";
  const sel=bookSer,items=posterItems(sel),imgs={},redraw=()=>{if(document.getElementById("poster-cv")===cv)drawPoster(cv,sel,items,imgs)};
@@ -1439,6 +1440,7 @@ function renderBooks(){
  <p class="note">Starting with Flawless? That's where most readers begin, and it works fine. You'll just meet Violet, Cole and the Gold Rush crew already paired up.</p>
  <div class="controls" role="group" aria-label="Filter by series">${serChips}</div>
  ${shelfHTML(inSer)}
+ ${posterBox()}
  ${extrasBox()}
  ${groups.map(s=>`<details class="ser-dd" data-ser="${s}"${groups.length===1||serOpen.includes(s)?" open":""}><summary class="group-h"><h3>${sw(s)}${esc(SERIES[s].name)}</h3><span>${esc(SERIES[s].town)} · ${BOOKLIST.filter(b=>b.s===s).length} book${BOOKLIST.filter(b=>b.s===s).length>1?"s":""}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
  <div class="grid wide">${BOOKLIST.filter(b=>b.s===s).map(b=>{const key="bk-"+b.c,i=bi(b.c);
@@ -1449,6 +1451,7 @@ function renderBooks(){
  v.querySelectorAll("[data-bs]").forEach(b=>b.addEventListener("click",()=>{bookSer=b.dataset.bs;renderBooks()}));
  wireShelf();
  v.querySelectorAll(".ser-dd").forEach(d=>d.addEventListener("toggle",()=>{if(groups.length===1)return;const o=new Set(store.get("silverSerOpen",[]));d.open?o.add(d.dataset.ser):o.delete(d.dataset.ser);store.set("silverSerOpen",[...o])}));
+ {const pb=$("#posterbox");if(pb.open)buildPoster();pb.addEventListener("toggle",()=>{store.set("silverPosterOpen",pb.open);if(pb.open)buildPoster()})}
  $("#extrabox").addEventListener("toggle",e=>store.set("silverExtrasOpen",e.target.open));
 }
 
