@@ -98,6 +98,17 @@ h3{font-family:var(--display);font-weight:500;font-size:1.18rem;margin:0;letter-
 .count{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-left:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
 .grid.wide{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+.ser-dd{margin-top:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.ser-dd>summary.group-h{position:relative;list-style:none;cursor:pointer;margin:0;padding:12px 46px 12px 16px;border-bottom:0;align-items:center;min-height:44px;box-sizing:border-box}
+.ser-dd>summary::-webkit-details-marker{display:none}
+.ser-dd>summary h3{margin:0}
+.ser-dd>summary .chev{position:absolute;right:16px;top:50%;margin-top:-10px;width:20px;height:20px;color:var(--muted);transition:transform .2s}
+.ser-dd[open]>summary{border-bottom:1px solid var(--line)}
+.ser-dd[open]>summary .chev{transform:rotate(180deg)}
+.ser-dd>summary:hover h3{color:var(--accent)}
+.ser-dd>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ser-dd>.grid{padding:14px}
+@media (max-width:600px){.ser-dd>.grid{padding:10px}.ser-dd>summary.group-h{flex-wrap:wrap;row-gap:2px}.ser-dd>summary.group-h span{flex-basis:100%}}
 .group-h{display:flex;align-items:baseline;gap:10px;margin:26px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
 .group-h:first-child{margin-top:0}
 .group-h span{font-family:var(--mono);font-size:.75rem;color:var(--muted)}
@@ -1183,7 +1194,7 @@ let lastW=innerWidth;
 addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{if(Math.abs(innerWidth-lastW)<40)return;lastW=innerWidth;if(current==="family")renderFamily();if(current==="map")renderMap()},250)});
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)show(b.dataset.tab)});
 function show(t,after){current=t;store.set("silverTab",t);renderTabs();({books:renderBooks,characters:renderChars,world:renderWorld,recaps:renderRecaps,family:renderFamily,map:renderMap})[t]();window.scrollTo({top:0});if(after)requestAnimationFrame(after)}
-function flash(el){if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),2200)}
+function flash(el){if(!el)return;const dd=el.closest("details.ser-dd");if(dd&&!dd.open)dd.open=true;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),2200)}
 
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;go(b.dataset.go)});
 function go(ref){const i=ref.indexOf(":"),k=ref.slice(0,i),id=ref.slice(i+1);
@@ -1421,6 +1432,7 @@ function renderBooks(){
  const nBooks=BOOKLIST.filter(b=>inSer(b.s)).length;
  const orderOpen=store.get("silverOrderOpen",false);
  const groups=Object.keys(SERIES).filter(s=>inSer(s)&&BOOKLIST.some(b=>b.s===s));
+ const serOpen=store.get("silverSerOpen",[]);
  const serChips=[["all","All four series"],["grr","Gold Rush Ranch"],["cs","Chestnut Springs"],["rh","Rose Hill"],["el","Emerald Lake"]].map(([k,l])=>`<button class="chip" data-bs="${k}" aria-pressed="${bookSer===k}">${k!=="all"?sw(k):""}${esc(l)}</button>`).join("");
  v.innerHTML=`${heroHTML()}<p class="eyebrow">Start here</p><h2>Book Guide</h2>
  <p class="lede">All four series share one world: the Eatons of Chestnut Springs are the hub, and characters cross between towns. Every book stands alone, but this order (publication order) gives you every cameo in the right sequence. Premises only here; full plots live in Recaps.</p>
@@ -1428,14 +1440,15 @@ function renderBooks(){
  <div class="controls" role="group" aria-label="Filter by series">${serChips}</div>
  ${shelfHTML(inSer)}
  ${extrasBox()}
- ${groups.map(s=>`<div class="group-h"><h3>${sw(s)}${esc(SERIES[s].name)}</h3><span>${esc(SERIES[s].town)}</span></div>
+ ${groups.map(s=>`<details class="ser-dd" data-ser="${s}"${groups.length===1||serOpen.includes(s)?" open":""}><summary class="group-h"><h3>${sw(s)}${esc(SERIES[s].name)}</h3><span>${esc(SERIES[s].town)} · ${BOOKLIST.filter(b=>b.s===s).length} book${BOOKLIST.filter(b=>b.s===s).length>1?"s":""}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
  <div class="grid wide">${BOOKLIST.filter(b=>b.s===s).map(b=>{const key="bk-"+b.c,i=bi(b.c);
   const body=`<p class="eyebrow">Read ${ord(i+1)} · ${esc(SERIES[b.s].name)} ${b.n} · ${b.year}</p><h3>${esc(b.title)}</h3><p class="trope">${esc(b.trope)}</p><p class="bk-plot">${esc(b.plot)}</p><span class="lbl" style="margin-top:10px">Main characters</span><div class="castlist">${b.cast.map(charLink).join("")}</div>`;
   return `<article class="card" id="b-${b.c}"><div class="bookcard">${coverHtml(b.c,b.title,b.col)}<div>${sp(b.sp>=0&&hideField(b.sp),key,body,"div")}
   <div class="bk-actions"><a class="buybtn" href="${affUrl(b.title)}" target="_blank" rel="${affRel}">${CART}Buy the book</a><button class="buybtn ghost" data-go="recap:${b.c}">Recap</button>${bonusBtn(b.c)}</div></div></div></article>`}).join("")}
-  ${s==="el"?`<article class="card" id="b-next" style="border-style:dashed"><div class="bookcard">${coverHtml("next",UPCOMING.title,"#7a8a99")}<div><p class="eyebrow">Coming · Emerald Lake 2 · ${UPCOMING.date}</p><h3>${esc(UPCOMING.title)}</h3>${sp(hideItem(bi("FD")),"bk-next",`<p class="bk-plot">${esc(UPCOMING.note)}</p>`,"div")}<div class="bk-actions"><a class="buybtn" href="${affUrl(UPCOMING.title)}" target="_blank" rel="${affRel}">${CART}Pre-order</a></div></div></div></article>`:""}</div>`).join("")}`;
+  ${s==="el"?`<article class="card" id="b-next" style="border-style:dashed"><div class="bookcard">${coverHtml("next",UPCOMING.title,"#7a8a99")}<div><p class="eyebrow">Coming · Emerald Lake 2 · ${UPCOMING.date}</p><h3>${esc(UPCOMING.title)}</h3>${sp(hideItem(bi("FD")),"bk-next",`<p class="bk-plot">${esc(UPCOMING.note)}</p>`,"div")}<div class="bk-actions"><a class="buybtn" href="${affUrl(UPCOMING.title)}" target="_blank" rel="${affRel}">${CART}Pre-order</a></div></div></div></article>`:""}</div></details>`).join("")}`;
  v.querySelectorAll("[data-bs]").forEach(b=>b.addEventListener("click",()=>{bookSer=b.dataset.bs;renderBooks()}));
  wireShelf();
+ v.querySelectorAll(".ser-dd").forEach(d=>d.addEventListener("toggle",()=>{if(groups.length===1)return;const o=new Set(store.get("silverSerOpen",[]));d.open?o.add(d.dataset.ser):o.delete(d.dataset.ser);store.set("silverSerOpen",[...o])}));
  $("#extrabox").addEventListener("toggle",e=>store.set("silverExtrasOpen",e.target.open));
 }
 
