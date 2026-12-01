@@ -145,7 +145,8 @@ a.lnk,button.lnk{color:var(--accent);background:none;border:0;padding:0;font:inh
 .seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .towns{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:18px}
 .town{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.town-hero{position:relative;height:190px;background:var(--sunk)}
+.town-hero{position:relative;aspect-ratio:3/2;background:var(--sunk)}
+.town-pc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .town-art{position:absolute;inset:0;width:100%;height:100%;display:block}
 .town-fan{position:absolute;right:14px;bottom:-18px;display:flex;align-items:flex-end}
 .tf{width:58px;margin-left:-18px;padding:0;border:0;background:none;cursor:pointer;transform:rotate(var(--r));transform-origin:50% 100%;transition:transform .2s;z-index:calc(1 + var(--i))}
@@ -189,7 +190,7 @@ a.lnk,button.lnk{color:var(--accent);background:none;border:0;padding:0;font:inh
 .tl-card b{font-family:var(--display);font-weight:400;font-size:1.15rem}
 .tl-card p{margin:2px 0 0;font-size:.9rem;color:var(--muted)}
 .tl-row.flash .tl-card{box-shadow:0 0 0 3px var(--accent)}
-@media (max-width:600px){.town-hero{height:150px}.tf{width:46px;margin-left:-14px}.town-body h3{padding-right:0}.tl2::before{left:78px}.tl-row{grid-template-columns:64px 28px minmax(0,1fr)}.tl-when{font-size:.62rem}}
+@media (max-width:600px){.tf{width:46px;margin-left:-14px}.town-body h3{padding-right:0}.tl2::before{left:78px}.tl-row{grid-template-columns:64px 28px minmax(0,1fr)}.tl-when{font-size:.62rem}}
 @media (prefers-reduced-motion:reduce){.tf{transition:none}}
 /* welcome banner: prairie dusk */
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:center;margin:0 0 26px;padding:28px 28px 46px;border-radius:18px;overflow:hidden;color:#fff;isolation:isolate;
@@ -1603,7 +1604,8 @@ function townArt(s){
   +`<g><rect x="150" y="112" width="4" height="26" fill="#f2efe6"/><rect x="226" y="112" width="4" height="26" fill="#f2efe6"/><g>${[0,1,2,3,4,5].map(i=>`<rect x="${154+i*12}" y="116" width="12" height="5" fill="${i%2?"#ffffff":"#c0607a"}"/>`).join("")}</g><g>${[0,1,2,3,4,5].map(i=>`<rect x="${154+i*12}" y="128" width="12" height="5" fill="${i%2?"#ffffff":"#2e7d6b"}"/>`).join("")}</g></g>`
   
   +[[20,112,26],[36,114,32],[380,112,30],[394,114,24]].map(([x,y,h])=>pine(x,y,h,"#3f6346")).join("")}
- return `<svg class="town-art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`}
+ const nm=(TOWNS.find(t=>t.s===s)||{}).name||"";
+ return `<svg class="town-art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg><img class="town-pc" src="towns/${s}.jpg" alt="Illustrated postcard of ${esc(nm)}" loading="lazy" onerror="this.remove()">`}
 
 function townsHTML(){
  return `<div class="towns">${TOWNS.map(t=>{
